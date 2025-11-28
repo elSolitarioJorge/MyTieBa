@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="0dp"
+    app:cardPreventCornerOverlap="false"
+    app:cardUseCompatPadding="false"
+    tools:layout_height="230dp"
+    tools:layout_width="288dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/tv_comments"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/xin_zeng_ping_lun"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_xs"
+            app:layout_constraintEnd_toEndOf="@+id/tv_count_comments"
+            app:layout_constraintStart_toStartOf="@+id/tv_count_comments"
+            app:layout_constraintTop_toBottomOf="@+id/view_3" />
+
+        <View
+            android:id="@+id/view_2"
+            android:layout_width="8dp"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:background="@color/gray"
+            app:layout_constraintEnd_toEndOf="@+id/tv_count_likes_post"
+            app:layout_constraintStart_toStartOf="@+id/tv_count_likes_post"
+            app:layout_constraintTop_toBottomOf="@+id/tv_count_likes_post" />
+
+        <View
+            android:id="@+id/view_3"
+            android:layout_width="8dp"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:background="@color/gray"
+            app:layout_constraintEnd_toEndOf="@+id/tv_count_comments"
+            app:layout_constraintStart_toStartOf="@+id/tv_count_comments"
+            app:layout_constraintTop_toBottomOf="@+id/tv_count_comments" />
+
+        <TextView
+            android:id="@+id/tv_count_likes_post"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_l"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/gl_v_right"
+            app:layout_constraintStart_toStartOf="@+id/gl_v_left"
+            app:layout_constraintTop_toTopOf="@+id/gl_h_bottom" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/gl_h_bottom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.58" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/gl_h_top"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.3" />
+
+        <ImageView
+            android:id="@+id/iv_spread"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="16dp"
+            android:scaleType="centerInside"
+            app:layout_constraintBottom_toTopOf="@+id/gl_h_top"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/ic_profile_spread" />
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="@string/tie_zi_chuang_zuo_zhong_xin"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_m"
+            app:layout_constraintBottom_toBottomOf="@+id/iv_spread"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/iv_spread" />
+
+        <View
+            android:id="@+id/view_median"
+            android:layout_width="1dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="30dp"
+            android:background="@color/gray"
+            app:layout_constraintBottom_toTopOf="@id/gl_h_bottom"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/gl_h_top" />
+
+        <TextView
+            android:id="@+id/tv_god"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="48dp"
+            android:text="@string/da_shen_ren_zheng"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_s"
+            app:layout_constraintBottom_toBottomOf="@+id/view_median"
+            app:layout_constraintEnd_toStartOf="@+id/view_median"
+            app:layout_constraintTop_toTopOf="@+id/view_median" />
+
+        <ImageView
+            android:id="@+id/iv_god"
+            android:layout_width="28dp"
+            android:layout_height="24dp"
+            android:layout_marginEnd="8dp"
+            android:scaleType="centerInside"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_god"
+            app:layout_constraintEnd_toStartOf="@+id/tv_god"
+            app:layout_constraintTop_toTopOf="@+id/tv_god"
+            app:srcCompat="@drawable/ic_profile_god" />
+
+        <TextView
+            android:id="@+id/tv_data_post"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="@string/tie_zi_shu_ju"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_s"
+            app:layout_constraintBottom_toBottomOf="@+id/iv_data_post"
+            app:layout_constraintStart_toEndOf="@+id/iv_data_post"
+            app:layout_constraintTop_toTopOf="@+id/iv_data_post" />
+
+        <ImageView
+            android:id="@+id/iv_data_post"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="48dp"
+            app:layout_constraintBottom_toBottomOf="@+id/view_median"
+            app:layout_constraintStart_toEndOf="@+id/view_median"
+            app:layout_constraintTop_toTopOf="@+id/view_median"
+            app:srcCompat="@drawable/ic_profile_data" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/gl_v_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.333333" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/gl_v_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.666666" />
+
+        <TextView
+            android:id="@+id/tv_count_views"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_l"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/gl_v_left"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/gl_h_bottom" />
+
+        <View
+            android:id="@+id/view_1"
+            android:layout_width="8dp"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:background="@color/gray"
+            app:layout_constraintEnd_toEndOf="@+id/tv_count_views"
+            app:layout_constraintStart_toStartOf="@+id/tv_count_views"
+            app:layout_constraintTop_toBottomOf="@+id/tv_count_views" />
+
+        <TextView
+            android:id="@+id/tv_views"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/xin_zeng_liu_lan"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_xs"
+            app:layout_constraintEnd_toEndOf="@+id/tv_count_views"
+            app:layout_constraintStart_toStartOf="@+id/tv_count_views"
+            app:layout_constraintTop_toBottomOf="@+id/view_1" />
+
+        <TextView
+            android:id="@+id/tv_likes_post"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/xin_zeng_dian_zan"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_xs"
+            app:layout_constraintEnd_toEndOf="@+id/tv_count_likes_post"
+            app:layout_constraintStart_toStartOf="@+id/tv_count_likes_post"
+            app:layout_constraintTop_toBottomOf="@+id/view_2" />
+
+        <TextView
+            android:id="@+id/tv_count_comments"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_l"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/gl_v_right"
+            app:layout_constraintTop_toTopOf="@+id/gl_h_bottom" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

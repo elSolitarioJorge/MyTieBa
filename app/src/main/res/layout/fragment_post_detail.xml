@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <ImageView
+        android:id="@+id/toolbar"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:scaleType="fitCenter"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/pic_post_top" />
+
+
+    <ImageView
+        android:id="@+id/bottom_bar"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:srcCompat="@drawable/pic_post_bottom" />
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/bottom_bar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/toolbar" >
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.google.android.material.appbar.CollapsingToolbarLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/white"
+                app:layout_scrollFlags="scroll|exitUntilCollapsed">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <androidx.constraintlayout.widget.Barrier
+                        android:id="@+id/br_post_bottom"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:barrierDirection="bottom"
+                        app:constraint_referenced_ids="iv_author_avatar,tv_author_name,tv_post_date,tv_post_ip,tv_content_title,tv_content_body,iv_pic_1,iv_pic_2,iv_pic_3" />
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/iv_author_avatar"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="12dp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:shapeAppearance="@style/CircleImageStyle"
+                        app:srcCompat="@drawable/avatar_user_001" />
+
+                    <TextView
+                        android:id="@+id/tv_author_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_marginTop="2dp"
+                        android:text="贴吧用户001"
+                        android:textColor="@color/black"
+                        app:layout_constraintStart_toEndOf="@+id/iv_author_avatar"
+                        app:layout_constraintTop_toTopOf="@+id/iv_author_avatar" />
+
+                    <TextView
+                        android:id="@+id/tv_post_date"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:layout_marginTop="4dp"
+                        android:text="10-26"
+                        android:textSize="10sp"
+                        app:layout_constraintStart_toEndOf="@+id/iv_author_avatar"
+                        app:layout_constraintTop_toBottomOf="@+id/tv_author_name" />
+
+                    <TextView
+                        android:id="@+id/tv_post_ip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:text="IP属地:陕西"
+                        android:textSize="10sp"
+                        app:layout_constraintBottom_toBottomOf="@+id/tv_post_date"
+                        app:layout_constraintStart_toEndOf="@+id/tv_post_date"
+                        app:layout_constraintTop_toTopOf="@+id/tv_post_date" />
+
+                    <TextView
+                        android:id="@+id/tv_content_title"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="16dp"
+                        android:text="我正在经历人生中最美好的四个小时"
+                        android:textColor="@color/black"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/tv_post_date" />
+
+                    <TextView
+                        android:id="@+id/tv_content_body"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:fontFamily="sans-serif"
+                        android:text="我现在好高兴，翘了一节没用的课，跟我爸打电话，用自己学到的知识做专项扣除让我爸不用交个人所得税，晚上9点钟去新加入的社团加了一个大一学妹的微信，跟她聊天，是个难得的二次元，今天身体冷的出奇，去了一家一直很想去，但始终没去的羊肉汤馆，是我吃过最好的，我从10月1号开始馋羊肉，馋到今天，一大碗羊汤下去，心胸开阔，回学校的路上，在门口买了一根烤肠填补了喝完汤之后嘴巴里没味的感觉，太舒服了，今天晚上是我大学生涯里头最高兴的四个小时。我没喝酒，但是脑袋晕乎乎的。感觉是我这么长时间以来最放松的一次。这样美好的时候，也许以后都不会再有了。"
+                        android:textColor="@color/black"
+                        android:textSize="16sp"
+                        android:lineSpacingMultiplier="1.5"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/tv_content_title" />
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/iv_pic_1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="16dp"
+                        android:adjustViewBounds="true"
+                        android:scaleType="fitStart"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/tv_content_body"
+                        app:shapeAppearance="@style/RoundedImageStyle.Content"
+                        app:srcCompat="@drawable/img_content_003" />
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/iv_pic_2"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="16dp"
+                        android:adjustViewBounds="true"
+                        android:scaleType="fitStart"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/iv_pic_1"
+                        app:shapeAppearance="@style/RoundedImageStyle.Content"
+                        app:srcCompat="@drawable/img_content_003" />
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/iv_pic_3"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="16dp"
+                        android:adjustViewBounds="true"
+                        android:scaleType="fitStart"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/iv_pic_2"
+                        app:shapeAppearance="@style/RoundedImageStyle.Content"
+                        app:srcCompat="@drawable/img_content_003" />
+
+                    <ImageView
+                        android:id="@+id/btn_post_to_form"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:adjustViewBounds="true"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/br_post_bottom"
+                        app:srcCompat="@drawable/pic_post_to_forum" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </com.google.android.material.appbar.CollapsingToolbarLayout>
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:adjustViewBounds="true"
+                android:src="@drawable/pic_comment_top_bar"
+                app:layout_scrollFlags="enterAlways" />
+
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_comments"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior"/>
+
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

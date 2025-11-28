@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CircleImageStyle">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+    
+    <style name="RoundedImageStyle">
+        <item name="cornerFamily">rounded</item>
+    </style>
+
+    <style name="RoundedImageStyle.Avatar" parent="RoundedImageStyle">
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="RoundedImageStyle.Content" parent="RoundedImageStyle">
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="TopRoundedCard">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">16dp</item>
+        <item name="cornerSizeTopRight">16dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+</resources>

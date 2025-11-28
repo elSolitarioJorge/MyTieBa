@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/iv_user_avatar"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/br_comment_bottom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="iv_avatar,tv_user_name,tv_comment_body,iv_comment_pic_1,iv_comment_pic_2,iv_comment_pic_3" />
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/iv_avatar"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:shapeAppearance="@style/CircleImageStyle"
+        app:srcCompat="@drawable/avatar_user_001" />
+
+    <TextView
+        android:id="@+id/tv_user_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="4dp"
+        android:text="贴吧用户001"
+        android:textColor="@color/black"
+        app:layout_constraintStart_toEndOf="@+id/iv_avatar"
+        app:layout_constraintTop_toTopOf="@+id/iv_avatar" />
+
+    <TextView
+        android:id="@+id/tv_comment_body"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="16dp"
+        android:text="人猿相揖别只几个石头磨过小儿时节铜铁炉中翻火焰为问何时猜得不过几千寒热人世难逢开口笑上疆场彼此弯弓月流遍了郊原血一篇读罢头飞雪但记得斑斑点点几行陈迹五帝三皇神圣事骗了无涯过客有多少风流人物盗跖庄蹻流誉后更陈王奋起挥黄钺歌未竟东方白"
+        android:textColor="@color/black"
+        android:lineSpacingMultiplier="1.5"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/iv_avatar"
+        app:layout_constraintTop_toBottomOf="@+id/iv_avatar" />
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/iv_comment_pic_1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:adjustViewBounds="true"
+        android:scaleType="fitStart"
+        app:layout_constraintEnd_toEndOf="@+id/tv_comment_body"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="@+id/tv_comment_body"
+        app:layout_constraintTop_toBottomOf="@+id/tv_comment_body"
+        app:shapeAppearance="@style/RoundedImageStyle.Content"
+        app:srcCompat="@drawable/img_content_001" />
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/iv_comment_pic_2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:adjustViewBounds="true"
+        android:scaleType="fitStart"
+        app:layout_constraintEnd_toEndOf="@+id/tv_comment_body"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="@+id/tv_comment_body"
+        app:layout_constraintTop_toBottomOf="@+id/iv_comment_pic_1"
+        app:shapeAppearance="@style/RoundedImageStyle.Content"
+        app:srcCompat="@drawable/img_content_002" />
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/iv_comment_pic_3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:adjustViewBounds="true"
+        android:scaleType="fitStart"
+        app:layout_constraintEnd_toEndOf="@+id/tv_comment_body"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="@+id/tv_comment_body"
+        app:layout_constraintTop_toBottomOf="@+id/iv_comment_pic_2"
+        app:shapeAppearance="@style/RoundedImageStyle.Content"
+        app:srcCompat="@drawable/img_content_003" />
+
+    <TextView
+        android:id="@+id/tv_floor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="第2楼"
+        android:textSize="10sp"
+        app:layout_constraintStart_toStartOf="@+id/tv_comment_body"
+        app:layout_constraintTop_toBottomOf="@+id/br_comment_bottom" />
+
+    <TextView
+        android:id="@+id/tv_comment_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:text="11-04"
+        android:textSize="10sp"
+        app:layout_constraintBottom_toBottomOf="@+id/tv_floor"
+        app:layout_constraintStart_toEndOf="@+id/tv_floor"
+        app:layout_constraintTop_toTopOf="@+id/tv_floor" />
+
+    <TextView
+        android:id="@+id/tv_comment_ip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:text="陕西"
+        android:textSize="10sp"
+        app:layout_constraintBottom_toBottomOf="@+id/tv_floor"
+        app:layout_constraintStart_toEndOf="@+id/tv_comment_date"
+        app:layout_constraintTop_toTopOf="@+id/tv_floor" />
+
+    <ImageView
+        android:id="@+id/btn_endorse"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        app:layout_constraintBottom_toBottomOf="@+id/tv_endorse_count"
+        app:layout_constraintEnd_toStartOf="@+id/tv_endorse_count"
+        app:layout_constraintTop_toTopOf="@+id/tv_endorse_count"
+        app:srcCompat="@drawable/ic_endorse" />
+
+    <ImageView
+        android:id="@+id/btn_more"
+        android:layout_width="12dp"
+        android:layout_height="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="8dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/ic_more" />
+
+    <TextView
+        android:id="@+id/tv_endorse_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="24dp"
+        android:text="66"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="@+id/btn_more"
+        app:layout_constraintEnd_toStartOf="@+id/btn_more"
+        app:layout_constraintTop_toTopOf="@+id/btn_more" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

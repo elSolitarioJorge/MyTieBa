@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#132454">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/top_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/iv_forum_home"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:scaleType="fitStart"
+            android:src="@drawable/pic_forum_home_1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:id="@+id/toolbar_shade"
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:alpha="0"
+            android:background="#132454"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginStart="8dp"
+            app:layout_constraintBottom_toBottomOf="@+id/toolbar_shade"
+            app:layout_constraintStart_toStartOf="parent"
+            app:srcCompat="@drawable/ic_back" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/iv_avatar"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:scaleType="centerCrop"
+            android:alpha="0"
+            app:layout_constraintBottom_toBottomOf="@+id/btn_back"
+            app:layout_constraintStart_toEndOf="@+id/btn_back"
+            app:layout_constraintTop_toTopOf="@+id/btn_back"
+            app:shapeAppearance="@style/RoundedImageStyle.Avatar"
+            app:srcCompat="@drawable/avatar_forum_002" />
+
+        <TextView
+            android:id="@+id/tv_name_forum"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text="西安邮电大学吧"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:alpha="0"
+            app:layout_constraintBottom_toBottomOf="@+id/iv_avatar"
+            app:layout_constraintStart_toEndOf="@+id/iv_avatar"
+            app:layout_constraintTop_toTopOf="@+id/iv_avatar" />
+
+        <ImageView
+            android:id="@+id/iv_search"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginEnd="8dp"
+            app:layout_constraintBottom_toBottomOf="@+id/iv_message"
+            app:layout_constraintEnd_toStartOf="@+id/iv_message"
+            app:layout_constraintTop_toTopOf="@+id/iv_message"
+            app:srcCompat="@drawable/ic_search_2"
+            app:tint="@color/white" />
+
+        <ImageView
+            android:id="@+id/iv_message"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginEnd="8dp"
+            app:layout_constraintBottom_toBottomOf="@+id/iv_retweet"
+            app:layout_constraintEnd_toStartOf="@+id/iv_retweet"
+            app:layout_constraintTop_toTopOf="@+id/iv_retweet"
+            app:srcCompat="@drawable/ic_comment"
+            app:tint="@color/white" />
+
+        <ImageView
+            android:id="@+id/iv_retweet"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginEnd="8dp"
+            android:layout_marginBottom="8dp"
+            app:layout_constraintBottom_toBottomOf="@+id/toolbar_shade"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:srcCompat="@drawable/ic_retweet"
+            app:tint="@color/white" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/mcv_bottom_sheet"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:cardCornerRadius="16dp"
+        app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior"
+        app:behavior_peekHeight="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:background="#F2F2F4">
+
+            <ImageView
+                android:layout_width="44dp"
+                android:layout_height="18dp"
+                android:layout_gravity="center"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_spread"/>
+
+            <com.google.android.material.tabs.TabLayout
+                android:id="@+id/tl_bottom"
+                android:layout_width="match_parent"
+                android:layout_height="36dp"
+                app:tabPaddingStart="8dp"
+                app:tabPaddingEnd="8dp"
+                app:tabMode="scrollable"
+                app:tabMinWidth="36dp"
+                app:tabIndicatorHeight="0dp"
+                app:tabRippleColor="@null"/>
+
+            <androidx.viewpager2.widget.ViewPager2
+                android:id="@+id/vp_bottom"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"/>
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    
+
+
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

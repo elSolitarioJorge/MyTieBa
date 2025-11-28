@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="NightAdjusted.Theme.MyTieBa" parent="Theme.MaterialComponents.DayNight.NoActionBar.Bridge"/>
+
+    <!-- The final theme we use -->
+    <style name="Theme.MyTieBa" parent="NightAdjusted.Theme.MyTieBa" >
+        <item name="android:forceDarkAllowed" tools:targetApi="29">false</item>
+    </style>
+
+
+    <style name="NightAdjusted.Theme.Splash" parent="Theme.SplashScreen">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+    </style>
+
+    <style name="Theme.MyTieBa.Splash" parent="NightAdjusted.Theme.Splash">
+        <!--单色填充背景-->
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/bg_splash</item>
+        <!--起始窗口中心图标-->
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="31">@drawable/ic_splash</item>
+        <!--底部图片-->
+        <item name="android:windowSplashScreenBrandingImage" tools:targetApi="31">@drawable/splash_brand</item>
+        <item name="postSplashScreenTheme">@style/Theme.MyTieBa</item>
+    </style>
+</resources>

@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="0dp"
+    app:cardPreventCornerOverlap="false"
+    app:cardUseCompatPadding="false"
+    android:layout_marginTop="8dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="12dp">
+
+        <View
+            android:id="@+id/btn_retweet"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/gl_v_1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/br_content_bottom" />
+
+        <View
+            android:id="@+id/btn_comment"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/gl_v_2"
+            app:layout_constraintStart_toStartOf="@+id/gl_v_1"
+            app:layout_constraintTop_toBottomOf="@id/br_content_bottom" />
+
+        <View
+            android:id="@+id/btn_endorse"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/gl_v_2"
+            app:layout_constraintTop_toBottomOf="@id/br_content_bottom" />
+
+        <ImageView
+            android:id="@+id/iv_retweet"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            app:layout_constraintBottom_toBottomOf="@+id/btn_retweet"
+            app:layout_constraintEnd_toStartOf="@+id/tv_retweet_count"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toStartOf="@+id/btn_retweet"
+            app:layout_constraintTop_toTopOf="@+id/btn_retweet"
+            app:srcCompat="@drawable/ic_retweet" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/gl_v_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.333333" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/gl_v_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.666666" />
+
+        <androidx.constraintlayout.widget.Barrier
+            android:id="@+id/br_content_bottom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:barrierDirection="bottom"
+            app:constraint_referenced_ids="iv_picture_1,iv_picture_2,iv_picture_3,iv_avatar,tv_name_user,tv_reply_time,btn_close,tv_content_title,tv_content_body,iv_single_picture" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/iv_picture_1"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_marginEnd="1dp"
+            android:adjustViewBounds="true"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            app:layout_constraintEnd_toStartOf="@+id/gl_v_1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tv_content_body"
+            app:shapeAppearance="@style/RoundedImageStyle.Content"
+            app:srcCompat="@drawable/img_content_001"
+            tools:visibility="gone" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/iv_picture_2"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_marginStart="1dp"
+            android:layout_marginEnd="1dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            app:layout_constraintEnd_toStartOf="@+id/gl_v_2"
+            app:layout_constraintStart_toStartOf="@+id/gl_v_1"
+            app:layout_constraintTop_toBottomOf="@+id/tv_content_body"
+            app:shapeAppearance="@style/RoundedImageStyle.Content"
+            app:srcCompat="@drawable/img_content_001"
+            tools:visibility="gone" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/iv_picture_3"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_marginStart="1dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/gl_v_2"
+            app:layout_constraintTop_toBottomOf="@+id/tv_content_body"
+            app:shapeAppearance="@style/RoundedImageStyle.Content"
+            app:srcCompat="@drawable/img_content_001"
+            tools:visibility="gone" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/iv_avatar"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:scaleType="centerCrop"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeAppearance="@style/CircleImageStyle"
+            app:srcCompat="@drawable/avatar_user_001" />
+
+        <TextView
+            android:id="@+id/tv_name_user"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:text="贴吧用户001"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            app:layout_constraintStart_toEndOf="@+id/iv_avatar"
+            app:layout_constraintTop_toTopOf="@+id/iv_avatar" />
+
+        <TextView
+            android:id="@+id/tv_reply_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="回复于10分钟前"
+            android:textSize="10sp"
+            app:layout_constraintStart_toStartOf="@+id/tv_name_user"
+            app:layout_constraintTop_toBottomOf="@+id/tv_name_user" />
+
+        <ImageView
+            android:id="@+id/btn_close"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:padding="8dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/ic_close" />
+
+        <TextView
+            android:id="@+id/tv_content_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:text="鼠鼠的风流韵事之自传"
+            android:textColor="@color/black"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/iv_avatar" />
+
+        <TextView
+            android:id="@+id/tv_content_body"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:ellipsize="end"
+            android:maxLines="4"
+            android:text="鼠鼠今年二十有三，回望鼠生，有些趣事实令人发笑。此帖一为记录，二为有缘者见之而一乐。"
+            android:textColor="@color/black"
+            android:textSize="15sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tv_content_title" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/iv_single_picture"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:maxWidth="240dp"
+            android:maxHeight="300dp"
+            android:scaleType="fitStart"
+            android:visibility="visible"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tv_content_body"
+            app:shapeAppearance="@style/RoundedImageStyle.Content"
+            app:srcCompat="@drawable/img_content_002"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/tv_retweet_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:gravity="center"
+            android:text="94"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="@+id/btn_retweet"
+            app:layout_constraintEnd_toEndOf="@+id/btn_retweet"
+            app:layout_constraintStart_toEndOf="@id/iv_retweet"
+            app:layout_constraintTop_toBottomOf="@id/br_content_bottom" />
+
+        <ImageView
+            android:id="@+id/iv_comment"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            app:layout_constraintBottom_toBottomOf="@+id/btn_comment"
+            app:layout_constraintEnd_toStartOf="@+id/tv_comment_count"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toStartOf="@+id/gl_v_1"
+            app:layout_constraintTop_toTopOf="@+id/btn_comment"
+            app:srcCompat="@drawable/ic_comment" />
+
+        <TextView
+            android:id="@+id/tv_comment_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text="2091"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="@+id/btn_comment"
+            app:layout_constraintEnd_toEndOf="@+id/btn_comment"
+            app:layout_constraintStart_toEndOf="@id/iv_comment"
+            app:layout_constraintTop_toTopOf="@+id/btn_comment" />
+
+
+        <ImageView
+            android:id="@+id/iv_endorse"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            app:layout_constraintBottom_toBottomOf="@+id/btn_endorse"
+            app:layout_constraintEnd_toStartOf="@+id/tv_endorse_count"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toStartOf="@+id/btn_endorse"
+            app:layout_constraintTop_toTopOf="@+id/btn_endorse"
+            app:srcCompat="@drawable/ic_endorse" />
+
+        <TextView
+            android:id="@+id/tv_endorse_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text="9309"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="@+id/btn_endorse"
+            app:layout_constraintEnd_toEndOf="@+id/btn_endorse"
+            app:layout_constraintStart_toEndOf="@id/iv_endorse"
+            app:layout_constraintTop_toTopOf="@+id/btn_endorse" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>
